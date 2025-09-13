@@ -1,0 +1,13 @@
+kiteconnect>=4.0.0
+python-telegram-bot>=20.0
+asyncio
+selenium>=4.0.0
+pyotp>=2.6.0
+webdriver-manager>=3.8.0
+requests>=2.25.0
+schedule>=1.2.0
+
+# Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
